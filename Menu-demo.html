@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111111">
+<title>Oro & Basilico | Menu</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:#111;
+  color:#f5f0e6;
+  font-family:Georgia,serif;
+}
+header{
+  text-align:center;
+  padding:55px 20px 35px;
+  border-bottom:1px solid #8e713b;
+}
+.tag{
+  color:#c9a45c;
+  font:11px Arial,sans-serif;
+  letter-spacing:4px;
+}
+h1{
+  color:#d5b36a;
+  font-size:38px;
+  letter-spacing:3px;
+  margin:17px 0 8px;
+}
+header p{
+  color:#bdb5a5;
+  font-size:14px;
+}
+.demo{
+  color:#c9a45c;
+  font:10px Arial,sans-serif;
+  letter-spacing:2px;
+  margin-top:25px;
+}
+nav{
+  position:sticky;
+  top:0;
+  background:#171717;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:20px;
+  padding:17px 8px;
+  border-bottom:1px solid #59472c;
+  z-index:5;
+}
+nav a{
+  color:#d5b36a;
+  text-decoration:none;
+  font:12px Arial,sans-serif;
+}
+main{
+  max-width:650px;
+  margin:auto;
+  padding:20px;
+}
+section{padding:25px 0}
+h2{
+  color:#d5b36a;
+  font-size:24px;
+  border-bottom:1px solid #59472c;
+  padding-bottom:12px;
+}
+.dish{
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  padding:15px 0;
+  border-bottom:1px solid #302c25;
+}
+.dish h3{
+  font-size:17px;
+  margin:0 0 7px;
+  font-weight:normal;
+}
+.dish p{
+  color:#aaa397;
+  font:12px/1.5 Arial,sans-serif;
+  margin:0;
+}
+.price{
+  color:#d5b36a;
+  white-space:nowrap;
+  font-size:16px;
+}
+footer{
+  text-align:center;
+  padding:35px 15px;
+  color:#aaa397;
+  font:12px Arial,sans-serif;
+  border-top:1px solid #59472c;
+}
+footer strong{color:#d5b36a}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="tag">CUCINA ITALIANA</div>
+  <h1>ORO & BASILICO</h1>
+  <p>Il gusto della tradizione, con eleganza.</p>
+  <div class="demo">MENU DIGITALE · PROGETTO DIMOSTRATIVO</div>
+</header>
+
+<nav>
+  <a href="#antipasti">ANTIPASTI</a>
+  <a href="#primi">PRIMI</a>
+  <a href="#secondi">SECONDI</a>
+  <a href="#dolci">DOLCI</a>
+  <a href="#bevande">BEVANDE</a>
+</nav>
+
+<main>
+<section id="antipasti">
+<h2>Antipasti</h2>
+<div class="dish">
+<div><h3>Bruschette mediterranee</h3>
+<p>Pomodorini, basilico fresco e olio EVO.</p></div>
+<span class="price">€ 9</span>
+</div>
+<div class="dish">
+<div><h3>Tagliere della tradizione</h3>
+<p>Selezione di formaggi e specialità italiane.</p></div>
+<span class="price">€ 15</span>
+</div>
+</section>
+
+<section id="primi">
+<h2>Primi piatti</h2>
+<div class="dish">
+<div><h3>Risotto allo zafferano</h3>
+<p>Riso Carnaroli, zafferano e parmigiano.</p></div>
+<span class="price">€ 16</span>
+</div>
+<div class="dish">
+<div><h3>Tagliatelle al ragù</h3>
+<p>Pasta fresca e ragù della tradizione.</p></div>
+<span class="price">€ 14</span>
+</div>
+</section>
+
+<section id="secondi">
+<h2>Secondi piatti</h2>
+<div class="dish">
+<div><h3>Filetto di manzo</h3>
+<p>Con contorno di verdure di stagione.</p></div>
+<span class="price">€ 24</span>
+</div>
+<div class="dish">
+<div><h3>Parmigiana di melanzane</h3>
+<p>Melanzane, pomodoro, basilico e formaggio.</p></div>
+<span class="price">€ 15</span>
+</div>
+</section>
+
+<section id="dolci">
+<h2>Dolci</h2>
+<div class="dish">
+<div><h3>Tiramisù della casa</h3>
+<p>Crema al mascarpone e caffè.</p></div>
+<span class="price">€ 7</span>
+</div>
+<div class="dish">
+<div><h3>Panna cotta</h3>
+<p>Con salsa ai frutti di bosco.</p></div>
+<span class="price">€ 6</span>
+</div>
+</section>
+
+<section id="bevande">
+<h2>Bevande</h2>
+<div class="dish">
+<div><h3>Acqua naturale</h3><p>50 cl</p></div>
+<span class="price">€ 2</span>
+</div>
+<div class="dish">
+<div><h3>Cola</h3><p>33 cl</p></div>
+<span class="price">€ 3</span>
+</div>
+<div class="dish">
+<div><h3>Caffè</h3><p>Espresso</p></div>
+<span class="price">€ 2</span>
+</div>
+</section>
+</main>
+
+<footer>
+  <strong>ORO & BASILICO</strong>
+  <p>Grazie per averci scelto.</p>
+  <p>Concept realizzato da DUALPIXGUYS</p>
+  <p>Menu dimostrativo · Prezzi e piatti inventati</p>
+</footer>
+
+</body>
+</html>
